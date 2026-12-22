@@ -1,0 +1,2 @@
+
+average = np.sum
